@@ -36,5 +36,5 @@ application:
       service: srs
 services:
   srs:
-    # upstream: ossrs/srs:8.0.65
-    image: registry.lazycat.cloud/czyt/ossrs/srs:4b93f3a3e5649703
+    # upstream: ossrs/srs:8.0.82
+    image: registry.lazycat.cloud/czyt/ossrs/srs:018ffd380e40e1ca
